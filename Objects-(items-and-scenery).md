@@ -1,1 +1,1 @@
-Lost Kitty items and scenery.
+Lost Kitty items and scenery
