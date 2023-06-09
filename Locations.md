@@ -1,0 +1,1 @@
+Lost Kitty map locations
